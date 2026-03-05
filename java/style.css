@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background-color: #f9f9f9;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+header{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 50px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    z-index: 100;
+}
+.logo{
+    width: 150px;
+    pointer-events: none;
+    margin-right: 270px;
+    animation: rotate 6s ;
+}
+@keyframes rotate {
+    100% {
+      transform: rotate(360deg)
+    }
+  }
+
+.navbar a{
+    text-decoration: none;
+    color: #359381;
+    padding: 6px 15px;
+    border-radius: 20px;
+    margin: 0 10px;
+    font-weight: 600;
+    box-shadow: 0 5px 15px;
+    animation: fade-up 1.5s;
+}
+@keyframes fade-up{
+    0%{
+        opacity: 0;
+        transform: translateY(30px) scale(0.9);
+    }
+
+}
+.navbar a:hover,
+.navbar a.active{
+    background-color: #359381;
+    color: #fff;
+    transition: 200ms;
+}
+
+.main{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+        opacity: 0;
+        transform: translate(30px);
+        animation: moveup 0.5s linear forwards;
+    }
+    @keyframes moveup {
+        100%{
+            opacity: 1;
+            transform: translate(0px);
+        }
+}
+#text{
+    position: absolute;
+    font-size: 5em;
+   top: 279px;
+    color:#fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, .2);
+    animation: fade-up 0.5s;
+}
+@keyframes fade-up{
+    0%{
+        opacity: 0;
+        transform: translateY(30px) scale(0.9);
+    }
+}
+.main img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+    
+}
+.tree{
+    
+    opacity: 0;
+    transform: translate(30px);
+    animation: moveup 1.5s linear forwards;
+}
+@keyframes moveup {
+    100%{
+        opacity: 1;
+        transform: translate(0px);
+    }
+}
+.tree2{
+    animation: movex 7s linear ;
+}
+@keyframes movex{
+    0%{
+        top: 100px;
+    }
+}
+
+.plant{
+   
+    opacity: 0;
+    transform: translate(30px);
+    animation: moveup 1.5s linear forwards;
+}
+@keyframes moveup {
+    100%{
+        opacity: 1;
+        transform: translate(0px);
+    }
+}
+.hill3{
+    animation: move4 5s linear ;
+}
+@keyframes move4{
+    0%{
+        top: 100px;
+    }
+}
+.hill4{
+    animation: move5 2s linear 
+}
+@keyframes move5 {
+    0%{
+        top: 100px;
+    }    
+}
+.hill1{
+    animation: move6  2s linear 
+}
+@keyframes move6 {
+    0%{
+        top: 100px;
+    }
+}
+.hill2{
+    animation: move6  3s linear 
+}
+@keyframes move6 {
+    0%{
+        top: 100px;
+    }
+
+}
+.hill5{
+    animation: move6  4s linear 
+}
+@keyframes move6 {
+    0%{
+        top: 100px;
+    }
+}
